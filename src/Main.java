@@ -374,7 +374,7 @@ if (subjectChoice == 0)
     // I'll clear console after this once I find out how it's done
 
     System.out.println("Your total grade is " + FinishedGrade+"/42");
-    System.out.println("Making your average a total of " + AvgGrade);
+    System.out.println("Making your average a total of: " + AvgGrade);
 }
 
 
